@@ -1,0 +1,36 @@
+name: journal_mood_ai_app
+description: "Journal to Mental Health Insights Generator using Generative AI"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  http: ^1.1.2
+  google_fonts: ^6.1.0
+  glassmorphism: ^3.0.0
+  fl_chart: ^0.66.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+  intl: ^0.19.0
+  lottie: ^3.0.0
+  shared_preferences: ^2.2.2
+  flutter_animate: ^4.5.0
+  uuid: ^4.2.2
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  

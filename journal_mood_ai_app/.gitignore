@@ -1,0 +1,22 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+android/
+ios/
+web/
+windows/
+linux/
+macos/
+*.iml
+.idea/
+
+# Node
+backend/node_modules/
+backend/.env
+backend/data/
+
+# Misc
+.DS_Store
