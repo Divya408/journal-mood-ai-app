@@ -1,9 +1,9 @@
 # MindJournal AI — Journal to Mental Health Insights Generator
 
+
 🔗 **GitHub Repository:** [github.com/Divya408/journal-mood-ai-app](https://github.com/Divya408/journal-mood-ai-app)
 
-
-A Flutter + Node.js final-year engineering project that lets users journal
+A Flutter + Node.js third year engineering project that lets users journal
 their thoughts and receive AI-assisted mood analysis, recommendations,
 motivational quotes, and wellness suggestions — with full offline fallback
 so it always works, even without an OpenAI key or internet connection.
@@ -130,4 +130,4 @@ Happy · Sad · Angry · Anxious · Calm · Fear · Stress · Excited · Hopeful
 
 ## License
 
-Built for academic/final-year project use.
+Built for academic/third-year project use.
